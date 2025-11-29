@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(source venv/Scripts/activate)",
+      "Bash(pip install:*)",
+      "Bash(chmod:*)",
+      "Bash(tree:*)",
+      "Bash(echo:*)",
+      "Bash(timeout 30 python:*)",
+      "Bash(cat:*)",
+      "Bash(timeout 60 python:*)",
+      "Bash(start bash)",
+      "Bash(claude --print:*)",
+      "Bash(timeout 120 python:*)",
+      "Bash(tasklist:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
